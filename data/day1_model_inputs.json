@@ -1,0 +1,12 @@
+{
+    "nor_medium_mean": 89.1345909090909,
+    "nor_medium_std": 0.14559063911918943,
+    "sai_hard_mean": 88.31155555555556,
+    "sai_hard_std": 0.10772779482463073,
+    "norris_clean_laps": 22,
+    "sainz_clean_laps": 9,
+    "nor_real_stationary": 2.08,
+    "sai_in_lap": 90.842,
+    "sai_out_lap": 107.557,
+    "nor_25th_lap": 89.21
+}
